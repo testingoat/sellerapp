@@ -1,0 +1,8 @@
+{
+  "react-native": {
+    "firebase_app_id_file": {
+      "ios": "./ios/GoatGoat-Seller/GoogleService-Info.plist",
+      "android": "./android/app/google-services.json"
+    }
+  }
+}

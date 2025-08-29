@@ -1,0 +1,11 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = 'SellerApp'
+include ':app'
+includeBuild('../node_modules/@react-native/gradle-plugin')

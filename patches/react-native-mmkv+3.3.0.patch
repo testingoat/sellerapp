@@ -1,0 +1,25 @@
+diff --git a/node_modules/react-native-mmkv/react-native.config.js b/node_modules/react-native-mmkv/react-native.config.js
+index 1234567..89abcde 100644
+--- a/node_modules/react-native-mmkv/react-native.config.js
++++ b/node_modules/react-native-mmkv/react-native.config.js
+@@ -1,20 +1,12 @@
+ // https://github.com/react-native-community/cli/blob/main/docs/dependencies.md
+ 
+ module.exports = {
+   dependency: {
+     platforms: {
+       /**
+        * @type {import('@react-native-community/cli-types').IOSDependencyParams}
+        */
+       ios: {},
+       /**
+        * @type {import('@react-native-community/cli-types').AndroidDependencyParams}
+        */
+       android: {
+-        cxxModuleCMakeListsModuleName: 'react-native-mmkv',
+-        cxxModuleCMakeListsPath: 'CMakeLists.txt',
+-        cxxModuleHeaderName: 'NativeMmkvModule',
+       },
+     },
+   },
+ };
